@@ -1,6 +1,5 @@
 require! {
     '../func/index': {flip}
-    '../syntax/index': {ᐡ}
 }
 
 export rev = (Array.from) >> (.reverse!)
@@ -23,7 +22,8 @@ export foldr1 = (f, xs) --> foldr1 f, rev xs
 
 export filter = (f, xs) --> [x for x in xs when f x]
 
-export reject = (f, xs) --> (flip filter) xs, ((f) >> (not))
+export reject = (f, xs) -->
+    (flip filter) xs, ((f) >> (not))
 
 export partition = (f, xs) --> [(filter f, xs), (reject f, xs)]
 

@@ -1,8 +1,4 @@
-require! {
-    '../util/list': {
-        uniq
-    }
-}
+exports <<< require './io/index'
 
 export cond = (...conditions) ->
     for condition in conditions
@@ -40,13 +36,23 @@ export ǀ = (.length)
 
 export ǁ = Math.abs
 
-export Δ = (xs, ys) --> uniq (++) [x for x in xs when x not in ys] [y for y in ys when y not in xs]
+export Δ = (xs, ys) -->
+    const list-mod = require '../util/list'
+    uniq = list-mod.uniq
 
-export ϵ = (x, xs) --> x in xs
+    uniq (++) [x for x in ^^xs when x not in ^^ys] [y for y in ^^ys when y not in ^^xs]
 
-export ᐡ = (++) >> uniq
+export ϵ = (x, xs) --> x in ^^xs
+
+export ᐡ = do
+    const list-mod = require '../util/list'
+    uniq = list-mod.uniq
+    (++) >> uniq
 
 export ᑦ = (xs, ys) -->
+    const list-mod = require '../util/list'
+    uniq = list-mod.uniq
+
     xsu = uniq xs
     ysu = uniq ys
     ϵ on [(x `ϵ` ysu) for x in xsu]
