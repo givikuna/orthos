@@ -1,3 +1,7 @@
+require! {
+    'child_process': {exec_sync}
+}
+
 exports <<< require './io/index'
 
 export cond = (...conditions) ->
@@ -47,6 +51,7 @@ export ϵ = (x, xs) --> x in ^^xs
 export ᐡ = do
     const list-mod = require '../util/list'
     uniq = list-mod.uniq
+
     (++) >> uniq
 
 export ᑦ = (xs, ys) -->

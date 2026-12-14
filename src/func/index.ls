@@ -29,14 +29,14 @@ export throttle = (delay, func) -->
         current-time = Date.now!
         if (current-time - last-time) >= delay then do
             func.apply this, args
-            last-time = current-time
+            last-time := current-time
         return
 
 export debounce = (delay, func) -->
     timeout-id = null
     (...args) ->
         clear-timeout timeout-id
-        timeout-id = set-timeout do
+        timeout-id := set-timeout do
             -> func ...args
             delay
         return
@@ -46,6 +46,6 @@ export lazy = (f) -->
     result = null
     (...args) ->
         if not evaluated
-            result = func ...args
-            evaluated yes
+            result := func ...args
+            evaluated := yes
         result

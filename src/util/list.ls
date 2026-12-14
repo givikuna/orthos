@@ -18,7 +18,7 @@ export fold1 = (f, xs) --> fold f, 1 xs
 
 export foldl1 = fold1
 
-export foldr1 = (f, xs) --> foldr1 f, rev xs
+export foldr1 = (f, xs) --> foldr f, rev xs
 
 export filter = (f, xs) --> [x for x in xs when f x]
 
@@ -43,11 +43,11 @@ export mem = member
 
 export map2 = (f, xs, ys) --> xs.map (x, i) -> f x, ys[i]
 
-export list-ref = (i, xs) --> if (>) 0 n then xs[x |> len |> (+ n)] else xs[n]
+export list-ref = (n, xs) --> if (>) 0 n then xs[x |> len |> (+ n)] else xs[n]
 
 export build-list = (n, f) --> (flip mapcar) [o til n] f
 
-export uniq = (xs) --> [...(new Set xs)]
+export uniq = --> [...(new Set it)]
 
 export sorted = (xs) -->
     if (>=) 1 (len xs) then return xs

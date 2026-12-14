@@ -6,7 +6,9 @@ require! {
         ᐡ,
         ᐣ,
         ᑦ
-    }
+    },
+    'prelude-ls': {flip},
+    '../util/list.ls': {len, fold0, foldl0}
 }
 
 export random = (min-val, max-val) -->
@@ -31,9 +33,9 @@ export expm1 = Math.expm1
 
 export change-in = (f, i) --> if typeof f is \number then f - i else f[0] - f[1]
 
-export factorial = (n) -->
-    if n < 0 or n.to-string!split '' .includes '.' then return mathjs.gamma n
-    if n is 0 or n is 1 then return 1 else return n * factorial dec n
+export factorial = -->
+    if it < 0 or it.to-string!split '' .includes '.' then return mathjs.gamma it
+    if it is 0 or it is 1 then return 1 else return it * factorial dec it
 
 export ǃ = factorial
 
@@ -47,11 +49,11 @@ export cos = Math.cos
 
 export tan = Math.tan
 
-export csc = (1 /) >> Math.sin
+export csc = (1 /) << Math.sin
 
-export sec = (1 /) >> Math.cos
+export sec = (1 /) << Math.cos
 
-export cot = (1 /) >> Math.tan
+export cot = (1 /) << Math.tan
 
 export arcsin = Math.asin
 
@@ -59,11 +61,11 @@ export arccos = Math.acos
 
 export arctan = Math.atan
 
-export arccsc = (1 /) >> Math.asin
+export arccsc = (1 /) << Math.asin
 
-export arcsec = (1 /) >> Math.acos
+export arcsec = (1 /) << Math.acos
 
-export arctan = (1 /) >> Math.atan
+export arctan = (1 /) << Math.atan
 
 export to-rad = (* Math.PI) >> (/ 180.0deg)
 
@@ -109,11 +111,11 @@ export even = (% 2) >> (is 0)
 
 export odd = (% 2) >> (isnt 0)
 
-export signum = --> if (>) 0 x then -1 else if (<) 0 x then 1 else 0
+export signum = --> if (>) 0 it then -1 else if (<) 0 it then 1 else 0
 
 export E = (n, ex) --> n * Math.pow 10 ex
 
-export is-natural-number = (n) --> n > 0 and Number.is-integer n
+export is-natural-number = --> it > 0 and Number.is-integer it
 
 export is-int = Number.is-integer
 

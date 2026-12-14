@@ -13,6 +13,8 @@ export earth-radius = 6378100m
 
 export ge = (G * earth-mass) / (earth-radius^2)
 
+export elementary-charge = 1.602176634 `E` -19C
+
 export gn = 9.807mpss
 
 export g = gn

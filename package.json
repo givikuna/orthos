@@ -1,6 +1,6 @@
 {
   "name": "orthos",
-  "version": "0.2.1.0",
+  "version": "0.2.1.1",
   "description": "Library for extending JavaScript/LiveScript functionality with utilities and macros.",
   "homepage": "https://github.com/givikuna/orthos",
   "repository": {
@@ -20,7 +20,7 @@
   "dependencies": {
     "child_process": "^1.0.2",
     "mathjs": "^15.3.0",
+    "prelude-ls": "^1.2.1",
     "readline-sync": "^1.4.10"
-  },
-  "devDependencies": {}
+  }
 }
