@@ -1,0 +1,8 @@
+# editors
+.vscode
+
+# devbox
+.direnv
+
+# mod
+node_modules
