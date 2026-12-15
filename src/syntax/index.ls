@@ -1,5 +1,6 @@
 require! {
-    'child_process': {exec_sync}
+    'child_process': {exec_sync},
+    'prelude-ls'   : {flip}
 }
 
 exports <<< require './io/index'
