@@ -6,10 +6,10 @@ export supertrim = (.replace /\r?\n|\r/g '') >> (.trim!)
 
 export string-append = (s1, s2) --> s1 + s2
 
-export title = (--> it
+export title = (--> (it
                         |> (.char-at 0)
                         |> upper
-                        |> (+ it.slice 1))
+                        |> (+ (it.slice 1))))
 
 export is-numeric = /^[-+]?\d+(\.\d+)?$/.test
 

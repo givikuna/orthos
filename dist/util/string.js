@@ -15,16 +15,16 @@
   out$.stringAppend = stringAppend = curry$(function(s1, s2){
     return s1 + s2;
   });
-  out$.title = title = (function(it){
-    return it + it.slice(1);
-  })(
-  upper(
-  function(it){
-    return it.charAt(0);
-  }(
-  function(it){
-    return it;
-  })));
+  out$.title = title = function(it){
+    return (function(it){
+      return it + it.slice(1);
+    })(
+    upper(
+    function(it){
+      return it.charAt(0);
+    }(
+    it)));
+  };
   out$.isNumeric = isNumeric = /^[-+]?\d+(\.\d+)?$/.test;
   out$.charcode = charcode = function(it){
     return it.charCodeAt(0);
