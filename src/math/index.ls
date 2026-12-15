@@ -8,7 +8,7 @@ require! {
         ᑦ
     },
     'prelude-ls': {flip},
-    '../util/list.ls': {len, fold0, foldl0}
+    '../util/list': {len, fold0, foldl0}
 }
 
 export random = (min-val, max-val) -->

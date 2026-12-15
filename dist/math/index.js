@@ -4,7 +4,7 @@
   mathjs = require('mathjs');
   ref$ = require('../syntax/index'), Δ = ref$.Δ, ᐡ = ref$.ᐡ, ᐣ = ref$.ᐣ, ᑦ = ref$.ᑦ;
   flip = require('prelude-ls').flip;
-  ref$ = require('../util/list.ls'), len = ref$.len, fold0 = ref$.fold0, foldl0 = ref$.foldl0;
+  ref$ = require('../util/list'), len = ref$.len, fold0 = ref$.fold0, foldl0 = ref$.foldl0;
   out$.random = random = curry$(function(minVal, maxVal){
     if (curry$(function(x$, y$){
       return x$ >= y$;
