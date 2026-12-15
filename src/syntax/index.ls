@@ -5,6 +5,8 @@ require! {
 
 exports <<< require './io/index'
 
+len = (.length)
+
 export cond = (...conditions) ->
     for condition in conditions
         if (is) true condition[0]
