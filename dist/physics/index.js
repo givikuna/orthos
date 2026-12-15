@@ -16,7 +16,7 @@
   out$.μ0 = μ0 = magneticConstant;
   out$.vacuumPermittivity = vacuumPermittivity = recip(μ0 * Math.pow(C, 2));
   out$.ε0 = ε0 = vacuumPermittivity;
-  out$.Ke = Ke = recip(4 * π * ε0);
+  out$.Ke = Ke = recip(4 * Math.pi * ε0);
   out$.electronMass = electronMass = E(9.1093837015, -31);
   out$.protonMass = protonMass = E(1.67262192, -27);
   out$.me = me = electronMass;

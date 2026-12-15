@@ -29,7 +29,7 @@ export vacuum-permittivity = recip (μ0 * C^2)
 
 export ε0 = vacuum-permittivity
 
-export Ke = recip (4 * π * ε0)
+export Ke = recip (4 * Math.pi * ε0)
 
 export electron-mass = 9.1093837015`E`-31
 
