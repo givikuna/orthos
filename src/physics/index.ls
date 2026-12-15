@@ -21,7 +21,7 @@ export g = gn
 
 export C = 299792458mps # speed of light
 
-export magnetic-constant = ((*) 4 π)`E`-7Hpm
+export magnetic-constant = ((*) 4 Math.pi)`E`-7Hpm
 
 export μ0 = magnetic-constant
 

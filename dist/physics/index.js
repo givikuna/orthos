@@ -12,7 +12,7 @@
   out$.C = C = 299792458;
   out$.magneticConstant = magneticConstant = E(curry$(function(x$, y$){
     return x$ * y$;
-  })(4, π), -7);
+  })(4, Math.pi), -7);
   out$.μ0 = μ0 = magneticConstant;
   out$.vacuumPermittivity = vacuumPermittivity = recip(μ0 * Math.pow(C, 2));
   out$.ε0 = ε0 = vacuumPermittivity;
