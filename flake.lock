@@ -60,11 +60,11 @@
     },
     "mk-script_2": {
       "locked": {
-        "lastModified": 1796506599,
-        "narHash": "sha256-m2k8OufQJunzcxLgO/zm8d4Sws7DOE55Zy9s9UcMs9M=",
+        "lastModified": 1797309550,
+        "narHash": "sha256-B9Zo7QB6JFVAZ+uN+BvhmbWGI7769/cfb43oTz1FocE=",
         "owner": "givikuna",
         "repo": "nix-mkScript",
-        "rev": "78cdf76cbd6b7aeda4a96d7c349c8e188be641a6",
+        "rev": "d205e986ed4e4c07ba9c5f898e12eefc62799ecd",
         "type": "github"
       },
       "original": {

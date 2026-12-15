@@ -39,7 +39,7 @@
               ])
               ++ [
                 (mkScript "orthos-compile" "scripts/compile.elv")
-                (mkScript "orthos-sync-ver" "scripts/sync-ver.elv")
+                (mkScript "orthos-sync-ver" "scripts/sync-ver.lisp")
               ];
           };
         }
