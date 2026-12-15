@@ -23,7 +23,7 @@
   });
   out$.foldl1 = foldl1 = fold1;
   out$.foldr1 = foldr1 = curry$(function(f, xs){
-    return foldr1(f, rev(xs));
+    return foldr(f, rev(xs));
   });
   out$.filter = filter = curry$(function(f, xs){
     var i$, len$, x, results$ = [];
@@ -77,7 +77,7 @@
       return f(x, ys[i]);
     });
   });
-  out$.listRef = listRef = curry$(function(i, xs){
+  out$.listRef = listRef = curry$(function(n, xs){
     if (curry$(function(x$, y$){
       return x$ > y$;
     })(0, n)) {
@@ -99,8 +99,8 @@
       return results$;
     }()), f);
   });
-  out$.uniq = uniq = function(xs){
-    return arrayFrom$(new Set(xs));
+  out$.uniq = uniq = function(it){
+    return arrayFrom$(new Set(it));
   };
   out$.sorted = sorted = function(xs){
     var mid, l, r;

@@ -32,7 +32,7 @@ export fn = lambda
 
 export λ = lambda
 
-export exec = exec-sync
+export exec = exec_sync
 
 export ƒ = lambda
 

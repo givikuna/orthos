@@ -57,7 +57,7 @@
     var lastTime;
     lastTime = 0;
     return function(){
-      var args, res$, i$, to$, currentTime, lastTime;
+      var args, res$, i$, to$, currentTime;
       res$ = [];
       for (i$ = 0, to$ = arguments.length; i$ < to$; ++i$) {
         res$.push(arguments[i$]);
@@ -74,7 +74,7 @@
     var timeoutId;
     timeoutId = null;
     return function(){
-      var args, res$, i$, to$, timeoutId;
+      var args, res$, i$, to$;
       res$ = [];
       for (i$ = 0, to$ = arguments.length; i$ < to$; ++i$) {
         res$.push(arguments[i$]);
@@ -91,7 +91,7 @@
     evaluated = false;
     result = null;
     return function(){
-      var args, res$, i$, to$, result;
+      var args, res$, i$, to$;
       res$ = [];
       for (i$ = 0, to$ = arguments.length; i$ < to$; ++i$) {
         res$.push(arguments[i$]);
@@ -99,7 +99,7 @@
       args = res$;
       if (!evaluated) {
         result = func.apply(null, args);
-        evaluated(true);
+        evaluated = true;
       }
       return result;
     };

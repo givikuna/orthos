@@ -62,7 +62,7 @@
   };
   out$.fn = fn = lambda;
   out$.λ = λ = lambda;
-  out$.exec = exec = execSync;
+  out$.exec = exec = exec_sync;
   out$.ƒ = ƒ = lambda;
   out$.ǀ = ǀ = function(it){
     return it.length;

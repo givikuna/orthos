@@ -40,14 +40,14 @@
       return f[0] - f[1];
     }
   });
-  out$.factorial = factorial = function(n){
-    if (n < 0 || n.toString().split('').includes('.')) {
-      return mathjs.gamma(n);
+  out$.factorial = factorial = function(it){
+    if (it < 0 || it.toString().split('').includes('.')) {
+      return mathjs.gamma(it);
     }
-    if (n === 0 || n === 1) {
+    if (it === 0 || it === 1) {
       return 1;
     } else {
-      return n * factorial(dec(n));
+      return it * factorial(dec(it));
     }
   };
   out$.ǃ = ǃ = factorial;
@@ -58,27 +58,27 @@
   out$.sin = sin = Math.sin;
   out$.cos = cos = Math.cos;
   out$.tan = tan = Math.tan;
-  out$.csc = csc = compose$((function(it){
+  out$.csc = csc = compose$(Math.sin, (function(it){
     return 1 / it;
-  }), Math.sin);
-  out$.sec = sec = compose$((function(it){
+  }));
+  out$.sec = sec = compose$(Math.cos, (function(it){
     return 1 / it;
-  }), Math.cos);
-  out$.cot = cot = compose$((function(it){
+  }));
+  out$.cot = cot = compose$(Math.tan, (function(it){
     return 1 / it;
-  }), Math.tan);
+  }));
   out$.arcsin = arcsin = Math.asin;
   out$.arccos = arccos = Math.acos;
   out$.arctan = arctan = Math.atan;
-  out$.arccsc = arccsc = compose$((function(it){
+  out$.arccsc = arccsc = compose$(Math.asin, (function(it){
     return 1 / it;
-  }), Math.asin);
-  out$.arcsec = arcsec = compose$((function(it){
+  }));
+  out$.arcsec = arcsec = compose$(Math.acos, (function(it){
     return 1 / it;
-  }), Math.acos);
-  out$.arctan = arctan = compose$((function(it){
+  }));
+  out$.arctan = arctan = compose$(Math.atan, (function(it){
     return 1 / it;
-  }), Math.atan);
+  }));
   out$.toRad = toRad = compose$((function(it){
     return it * Math.PI;
   }), (function(it){
@@ -133,14 +133,14 @@
   }), (function(it){
     return it !== 0;
   }));
-  out$.signum = signum = function(){
+  out$.signum = signum = function(it){
     if (curry$(function(x$, y$){
       return x$ > y$;
-    })(0, x)) {
+    })(0, it)) {
       return -1;
     } else if (curry$(function(x$, y$){
       return x$ < y$;
-    })(0, x)) {
+    })(0, it)) {
       return 1;
     } else {
       return 0;
@@ -149,8 +149,8 @@
   out$.E = E = curry$(function(n, ex){
     return n * Math.pow(10, ex);
   });
-  out$.isNaturalNumber = isNaturalNumber = function(n){
-    return n > 0 && Number.isInteger(n);
+  out$.isNaturalNumber = isNaturalNumber = function(it){
+    return it > 0 && Number.isInteger(it);
   };
   out$.isInt = isInt = Number.isInteger;
   out$.summation = summation = curry$(function(n, i, f){

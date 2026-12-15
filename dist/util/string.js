@@ -16,14 +16,14 @@
     return s1 + s2;
   });
   out$.title = title = (function(it){
-    return it + s.slice(1);
+    return it + it.slice(1);
   })(
   upper(
   function(it){
     return it.charAt(0);
   }(
-  function(s){
-    return s;
+  function(it){
+    return it;
   })));
   out$.isNumeric = isNumeric = /^[-+]?\d+(\.\d+)?$/.test;
   out$.charcode = charcode = function(it){

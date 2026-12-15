@@ -5,8 +5,8 @@
     if (toString$.call(s).slice(8, -1) === 'Array' || Array.isArray(s) || s instanceof Array) {
       return JSON.stringify(s);
     } else if (typeof s === 'boolean') {
-      return function(b){
-        if (b) {
+      return function(it){
+        if (it) {
           return true;
         } else {
           return false;
@@ -21,11 +21,11 @@
       return String(s);
     }
   };
-  out$.int = int = function(n){
-    if (typeof n === 'number') {
-      return Math.floor(n);
+  out$.int = int = function(it){
+    if (typeof it === 'number') {
+      return Math.floor(it);
     } else {
-      return Math.floor(Number(n));
+      return Math.floor(Number(it));
     }
   };
   out$.bool = bool = Boolean;
